@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "BOT NI RANDOLF",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "alceera.aternos.me:58473",
+    "port": 58473,
     "version": "",
     "try-creative": false
   },
